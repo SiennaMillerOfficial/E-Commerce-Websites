@@ -1,0 +1,24 @@
+{
+  "name": "wand-ai",
+  "version": "1.0.0",
+  "description": "wand-ai-take-home-assement",
+  "homepage": "https://github.com/SiennaMillerOfficial/E-Commerce-Websites#readme",
+  "bugs": {
+    "url": "https://github.com/SiennaMillerOfficial/E-Commerce-Websites/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SiennaMillerOfficial/E-Commerce-Websites.git"
+  },
+  "license": "ISC",
+  "author": "SiennaMiller",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open",
+    "test:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^11.2.0"
+  }
+}

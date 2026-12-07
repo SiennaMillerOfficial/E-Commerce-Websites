@@ -7,8 +7,8 @@ This repository contains Cypress automation tests for the QA assessment.
 1. Clone the repository and navigate into it:
 
 ```bash
-git clone <git+https://github.com/SiennaMillerOfficial/E-Commerce-Websites.git>
-cd <Wand-AI>
+git clone https://github.com/SiennaMillerOfficial/E-Commerce-Websites.git
+cd E-Commerce-Websites
 ```
 2. Install dependencies
 ```bash

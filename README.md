@@ -1,4 +1,4 @@
-QA
+# QA
 
 This repository contains Cypress automation tests for the QA assessment.
 
@@ -12,24 +12,15 @@ cd E-Commerce-Websites
 ```
 2. Install dependencies
 ```bash
-npm install 
+npm install
 ```
-3. Run tests cases
+3. Run test cases (headless)
 ```bash
-npm cypress run
+npm run test:run
 ```
-4. Run Test cases in GUI
+4. Run test cases in the Cypress GUI
 ```bash
-npm cypress open 
+npm test
 ```
-5. Open Videos
-```bash 
-cypress/videos
-```
-6. Open Screenshots
-```bash
-cypress/screenshots
-```
-
-
-
+5. Test run videos are saved in `cypress/videos`
+6. Failure screenshots are saved in `cypress/screenshots`

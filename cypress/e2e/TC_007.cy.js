@@ -14,7 +14,7 @@ describe ('To check checkout button is functional', ()=> {
         cy.get('#add-to-cart-sauce-labs-backpack').click()
         cy.get('#add-to-cart-sauce-labs-bike-light').click()
     })
-it('SCheckout buttons', ()=> {
+it('Checkout buttons', ()=> {
     cy.wait(1000)
 
    

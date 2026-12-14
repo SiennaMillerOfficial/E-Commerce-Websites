@@ -4,7 +4,7 @@ describe ('Verify order can be placed', ()=> {
         
     beforeEach('Login form', ()=> {
     
-        cy.visit('https://www.saucedemo.com/')
+        cy.visit('/')
         //found locator by tag name and attriubte value
         cy.get('input[placeholder="Username"]').type("standard_user")
         //found locator by Attribute name and value and type

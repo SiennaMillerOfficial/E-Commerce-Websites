@@ -23,3 +23,13 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+// Logs in to saucedemo.com (defaults to the standard test user)
+Cypress.Commands.add('login', (username = 'standard_user', password = 'secret_sauce') => {
+  cy.visit('/')
+  //found locator by tag name and attriubte value
+  cy.get('input[placeholder="Username"]').type(username)
+  //found locator by Attribute name and value and type
+  cy.get('[placeholder="Password"][type="password"]').type(password)
+  cy.get('#login-button').click()
+})

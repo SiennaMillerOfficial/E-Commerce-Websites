@@ -4,12 +4,7 @@ describe ('To check if items can be added to cart', ()=> {
         
     beforeEach('Login form', ()=> {
     
-        cy.visit('/')
-        //found locator by tag name and attriubte value
-        cy.get('input[placeholder="Username"]').type("standard_user")
-        //found locator by Attribute name and value and type
-        cy.get('[placeholder="Password"][type="password"]').type("secret_sauce")
-        cy.get('#login-button').click()
+        cy.login()
         
     })
 it('Shopping cart', ()=> {

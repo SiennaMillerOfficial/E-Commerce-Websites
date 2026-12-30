@@ -22,5 +22,6 @@ it('Checkout buttons', ()=> {
     cy.get('[placeholder="Last Name"][type="text"]').type("sauce")
     cy.get("#continue").click()
     cy.get('.header_secondary_container').scrollIntoView()
+    cy.get('[data-test="error"]').should('have.text', 'Error: Postal Code is required')
 })
 })

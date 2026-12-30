@@ -22,5 +22,6 @@ it('Checkout buttons', ()=> {
     cy.get('[placeholder="First Name"][type="text"]').type("secret_sauce")
     cy.get("#continue").click()
     cy.get('.header_secondary_container').scrollIntoView()
+    cy.get('[data-test="error"]').should('have.text', 'Error: Last Name is required')
 })
 })

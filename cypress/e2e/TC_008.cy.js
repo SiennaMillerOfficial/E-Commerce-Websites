@@ -23,5 +23,6 @@ it('Checkout buttons', ()=> {
    
     cy.get("#continue").click()
     cy.get('.header_secondary_container').scrollIntoView()
+    cy.get('[data-test="error"]').should('have.text', 'Error: First Name is required')
 })
 })
